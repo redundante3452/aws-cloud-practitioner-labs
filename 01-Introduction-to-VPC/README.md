@@ -20,9 +20,9 @@ Crear una VPC básica utilizando el VPC Wizard, configurar subredes públicas y 
 
 ## Capturas de pantalla
 ![VPC Creada](screenshots/image.png)
-![Subredes](screenshots/image\ copy.png)
-![Internet Gateway](screenshots/image\ copy\ 2.png)
-![Route Table](screenshots/image\ copy\ 3.png)
+![Subredes](screenshots/image%20copy.png)
+![Internet Gateway](screenshots/image%20copy%202.png)
+![Route Table](screenshots/image%20copy%203.png)
 
 ## Aplicación en la vida real
 La VPC es la base de casi toda la infraestructura en AWS. Permite aislar recursos, controlar el tráfico y mejorar la seguridad.
